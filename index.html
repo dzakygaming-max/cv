@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Profesional - Nama Anda</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="animated-bg"></div>
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+    <div class="floating-orb orb-4"></div>
+    <div class="grid-pattern"></div>
+
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Suki<span class="highlight">hitam.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#experience">Pengalaman</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <span class="greeting">Halo, Saya</span>
+                <h1 class="hero-title">Dzaky<span class="gradient-text">Arrahman</span></h1>
+                <p class="hero-subtitle">Front-End Developer | UI/UX Enthusiast | Siswa RPL</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+                    <a href="#" class="btn btn-outline">Unduh CV <i class="fas fa-download"></i></a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/dzakygaming-max"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/dzaky-musaba-445413422/"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/zotoooop?igsh=bzBqZmVnZnoxZWhl"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image reveal delay-200">
+                <div class="image-wrapper">
+                    <!-- Ganti src dengan foto Anda -->
+                    <img src="sukiliar.png" alt="Foto Profil">
+                    <div class="floating-badge badge-1"><i class="fas fa-code"></i> HTML/CSS</div>
+                    <div class="floating-badge badge-2"><i class="fab fa-js"></i> JavaScript</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title reveal">Tentang <span class="highlight">Saya</span></h2>
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <p>Saya adalah seorang siswa SMK jurusan Rekayasa Perangkat Lunak yang memiliki passion tinggi di bidang pengembangan web. Saya senang mempelajari teknologi baru dan selalu berdedikasi untuk menciptakan antarmuka pengguna yang menarik, responsif, dan mudah digunakan.</p>
+                    <p>Saat ini saya sedang fokus mendalami framework modern dan prinsip-prinsip desain UI/UX untuk meningkatkan kualitas kode dan tampilan visual proyek-proyek saya.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="10">0</h3>
+                            <p>Proyek Selesai</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="3">0</h3>
+                            <p>Sertifikasi</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="1">0</h3>
+                            <p>Tahun Belajar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Keahlian <span class="highlight">Saya</span></h2>
+            <div class="skills-grid">
+                <!-- Skill 1 -->
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80%"></div>
+                    </div>
+                </div>
+                <!-- Skill 2 -->
+                <div class="skill-card reveal delay-100">
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="72%"></div>
+                    </div>
+                </div>
+                <!-- Skill 3 -->
+                <div class="skill-card reveal delay-200">
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="67%"></div>
+                    </div>
+                </div>
+                <!-- Skill 4 -->
+                <div class="skill-card reveal delay-300">
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <h3>Python</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="34%"></div>
+                    </div>
+                </div>
+                <!-- Skill 5 -->
+                <div class="skill-card reveal delay-400">
+                    <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                    <h3>Git & GitHub</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="54%"></div>
+                    </div>
+                </div>
+                <!-- Skill 6 -->
+                <div class="skill-card reveal delay-500">
+                    <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Dasar Jaringan</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="44%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Education Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h2 class="section-title reveal">Pengalaman & <span class="highlight">Pendidikan</span></h2>
+            <div class="timeline">
+                <!-- Item 1 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025 - Sekarang</span>
+                        <h3>Siswa SMK - RPL</h3>
+                        <p class="timeline-place">SMK Muhammadiyah 1 bantul</p>
+                        <p>Mempelajari dasar-dasar pemrograman, pengembangan web, basis data, dan jaringan komputer.</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026</span>
+                        <h3>sertifikasi E-Learning</h3>
+                        <p class="timeline-place">My skill id</p>
+                        <p>mengikuti pelajaran online mempelajri JavaScript dan css</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2026</span>
+                        <h3>Sertifikasi Web Development</h3>
+                        <p class="timeline-place">Dicoding Indonesia</p>
+                        <p>Menyelesaikan kelas Belajar Dasar Pemrograman Web dan mendapatkan sertifikat kompetensi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Hubungi <span class="highlight">Saya</span></h2>
+            <p class="contact-subtitle reveal">Tertarik untuk bekerja sama? Jangan ragu untuk menghubungi saya!</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card reveal">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email</h3>
+                    <a href="mailto:email@anda.com">dzakiarahman405@gmail.com</a>
+                </div>
+                <div class="contact-card reveal delay-100">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>WhatsApp</h3>
+                    <a href="https://wa.me/6288227288627">+62 882-2728-8627</a>
+                </div>
+                <div class="contact-card reveal delay-200">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Lokasi</h3>
+                    <p>Indonesia,Yogyakarta</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Dzaky Arrahman. Dibuat dengan <i class="fas fa-heart" style="color: #ef4444;"></i> menggunakan HTML, CSS & JS.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
